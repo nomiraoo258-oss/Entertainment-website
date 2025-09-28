@@ -1,0 +1,135 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #0d0d0d;
+  color: white;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #ff4757;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: url('https://picsum.photos/1200/600?random=5') center/cover no-repeat;
+}
+.hero h1 {
+  font-size: 50px;
+}
+.hero button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.hero button:hover {
+  background: #ff6b81;
+}
+
+/* Sections */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+  color: #ff4757;
+}
+
+/* Grid for movies */
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Form */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.contact button {
+  padding: 10px;
+  background: #ff4757;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.contact button:hover {
+  background: #ff6b81;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
+footer .socials a {
+  margin: 0 10px;
+  color: white;
+  font-size: 20px;
+}
+footer .socials a:hover {
+  color: #ff4757;
+}
